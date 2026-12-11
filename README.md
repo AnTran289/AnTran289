@@ -14,10 +14,25 @@ Python · SQL · pandas · PostgreSQL
 **Data Engineering & Analytics**  
 dbt · Snowflake · Apache Airflow · Dimensional Modelling · ETL/ELT · Data Quality
 
+**BI & Reporting**  
+Power BI · Microsoft Fabric
+
 **Cloud & Development**  
 AWS (ECS, ECR, S3, EventBridge, CloudWatch) · Docker · GitHub Actions · Git · FastAPI · Streamlit
 
 ## 🚀 Featured Projects
+
+### [FreshLoop Power BI Demo](https://github.com/AnTran289/freshloop-powerbi-demo)
+
+Built a Power BI reporting solution for a food-rescue marketplace, with three pages covering orders, mobile engagement, and deal availability.
+
+- Reconciled **13,960 historical PostHog events** and **49 unique deal IDs** for the internal reporting project.
+- Resolved PostgreSQL TLS validation by configuring an Azure VNet data gateway, then verified report queries and refresh after migrating the semantic model.
+- Published an offline **Power BI demo** with synthetic data, DuckDB SQL examples, and previews of all three pages.
+
+**Tech:** `Power BI` `SQL` `Supabase PostgreSQL` `PostHog` `Azure VNet` `Microsoft Fabric`
+
+---
 
 ### 🏠 [Student Rental Intelligence](https://github.com/AnTran289/student-rental-intelligence)
 
